@@ -1,0 +1,63 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0c0f1a;
+  --bg2: #131728;
+  --bg3: #1b2035;
+  --accent: #e8c97e;
+  --accent2: #f0a96b;
+  --text: #eae8e0;
+  --muted: #8a8fa8;
+  --border: rgba(232, 201, 126, 0.15);
+  --card: rgba(255, 255, 255, 0.04);
+  --nav-bg: rgba(12, 15, 26, 0.88);
+  --ff-head: "Playfair Display", serif;
+  --ff-body: "DM Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--ff-body);
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-x: hidden;
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
